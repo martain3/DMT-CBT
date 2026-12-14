@@ -1,0 +1,27 @@
+llm:
+  model: ""
+  api_key: ""
+  base_url: ""
+
+hyperparameters:
+  style: [0, 1, 2, 3, 4, 5]
+  start_client_index: 121
+  end_client_index: 131
+  current_session: [1, 2, 3, 4, 5, 6]
+
+datasets:
+  candidate_a:
+    name: "dmt_cbt_multimodal"
+    root: "data/DMTCorpus/eval/rollouts/model_comparison/dmt_cbt_multimodal"
+  candidate_b:
+    name: "psydtllm"
+    root: "data/DMTCorpus/eval/rollouts/model_comparison/psydtllm"
+
+compare:
+  seed: 42
+  sample_size: null
+  swap_positions: true
+  max_retries: 3
+
+output:
+  output_dir: "runs/pairwise"

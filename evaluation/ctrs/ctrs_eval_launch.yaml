@@ -1,0 +1,16 @@
+mode: "all"  # all | single | list
+
+# mode=single 时生效
+single_script: "ctrs_eval_策略.py"
+
+# mode=list 时生效（按顺序执行）
+script_list:
+  - "ctrs_eval_人际.py"
+  - "ctrs_eval_关注.py"
+  - "ctrs_eval_合作.py"
+  # - "ctrs_eval_引导.py"
+  - "ctrs_eval_理解.py"
+  # - "ctrs_eval_策略.py"
+
+# all/list 模式下脚本执行间隔（秒）
+sleep_seconds: 0

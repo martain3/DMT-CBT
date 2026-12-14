@@ -1,0 +1,16 @@
+# 批量并行生成配置（供 framework/batch_generate.py 使用）
+
+# 基础会话生成配置（interaction.py 会读取这里）
+config_path: ""  # 使用 --config 或默认配置
+
+# 单个 key 从 OPENAI_API_KEY 读取。多 key 可通过本地 keys 文件传入。
+keys: []
+
+# 最大并发 worker 数。0 表示按 key 数自动并发，1串行，n为并行n。
+max_workers: 0
+
+# Python 解释器。留空时使用当前环境 python。
+python_bin: ""
+
+# 日志目录。留空时自动写到 runs/batch_logs/<utc_ts>
+log_dir: ""

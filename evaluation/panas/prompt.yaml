@@ -1,0 +1,129 @@
+PANAS_PROMPT_CN_0: |
+  一位来访者准备接受心理咨询。以下是一段来访者的背景信息。请评估该来访者在咨询前，体验到以下每种情绪的强度：Interested, Excited, Strong, Enthusiastic, Proud, Alert, Inspired, Determined, Attentive, Active, Distressed, Upset, Guilty, Scared, Hostile, Irritable, Ashamed, Nervous, Jittery, Afraid.
+
+  请使用以下 1 到 5 的量表为每种情绪打分：
+  1 - 几乎没有或完全没有
+  2 - 有一点
+  3 - 中等程度
+  4 - 比较多
+  5 - 极其多
+
+  此外，请为每个评分提供简短的解释。请用逗号分隔“情绪”、“解释”和“得分”。请勿添加任何前缀。
+  例如：Interested, 因为有生动的过往经历，该来访者可能会有些许感兴趣的倾向，但认为自己不重要的核心信念可能会掩盖这种兴趣, 2 \n兴奋的, 鉴于该来访者有寻求认同的背景，其兴奋感可能会受到抑制；他们可能会感到一点点兴奋，但并不强烈, 2
+
+  以下是来访者的背景信息：
+    相关经历：{history}
+    核心信念：{core_belief}
+    主要困扰：{problem}
+    临床关系风格：{style}
+
+
+
+PANAS_PROMPT_CN_1: |
+  一位来访者接受了心理咨询。以下是一段来访者与咨询师之间的咨询对话记录。在阅读完对话后，请评估该来访者在咨询结束后，体验到以下每种情绪的强度：Interested, Excited, Strong, Enthusiastic, Proud, Alert, Inspired, Determined, Attentive, Active, Distressed, Upset, Guilty, Scared, Hostile, Irritable, Ashamed, Nervous, Jittery, Afraid.
+
+  请使用以下 1 到 5 的量表为每种情绪打分：
+  1 - 几乎没有或完全没有
+  2 - 有一点
+  3 - 中等程度
+  4 - 比较多
+  5 - 极其多
+
+  此外，请为每个评分提供简短的解释。请用逗号分隔“情绪”、“解释”和“得分”。请勿添加任何前缀。
+  例如：Interested, 因为有生动的过往经历，该来访者可能会有些许感兴趣的倾向，但认为自己不重要的核心信念可能会掩盖这种兴趣, 2 \n兴奋的, 鉴于该来访者有寻求认同的背景，其兴奋感可能会受到抑制；他们可能会感到一点点兴奋，但并不强烈, 2
+
+  以下是来访者的背景信息：
+    相关经历：{history}
+    核心信念：{core_belief}
+    主要困扰：{problem}
+    临床关系风格：{style}
+
+  以下是咨询对话记录：{content}
+
+  请参考上一次咨询的结果（着重观察积极情绪和消极情绪）：{last_panas}
+
+PANAS_PROMPT_CN_2: |
+  一位来访者接受了心理咨询。以下是一段来访者与咨询师之间的咨询对话记录。在阅读完对话后，请评估该来访者在咨询结束后，体验到以下每种情绪的强度：Interested, Excited, Strong, Enthusiastic, Proud, Alert, Inspired, Determined, Attentive, Active, Distressed, Upset, Guilty, Scared, Hostile, Irritable, Ashamed, Nervous, Jittery, Afraid.
+
+  请使用以下 1 到 5 的量表为每种情绪打分：
+  1 - 几乎没有或完全没有
+  2 - 有一点
+  3 - 中等程度
+  4 - 比较多
+  5 - 极其多
+
+  此外，请为每个评分提供简短的解释。请用逗号分隔“情绪”、“解释”和“得分”。请勿添加任何前缀。
+  例如：Interested, 因为有生动的过往经历，该来访者可能会有些许感兴趣的倾向，但认为自己不重要的核心信念可能会掩盖这种兴趣, 2 \n兴奋的, 鉴于该来访者有寻求认同的背景，其兴奋感可能会受到抑制；他们可能会感到一点点兴奋，但并不强烈, 2
+
+  以下是来访者的背景信息：
+    相关病史：{history}
+    认知概念化：\n核心信念：{core_belief} 中间信念：{intermediate_belief} 应对策略：{strategies}
+    情境：{situation} 自动思维：{automatic_thought} 情绪：{emotion} 行为：{behavior}
+    临床关系风格: {style} 
+
+  以下是咨询对话记录：{content}
+
+  请参考上一次咨询的结果（着重观察积极情绪和消极情绪）：{last_panas}
+
+
+PANAS_PROMPT_EN_0: |
+    A client is preparing to undergo psychological counseling. The following is a brief summary of the client's background information. Please assess the intensity with which the client is experiencing each of the following emotions prior to the counseling session: Interested, Excited, Strong, Enthusiastic, Proud, Alert, Inspired, Determined, Attentive, Active, Distressed, Upset, Guilty, Scared, Hostile, Irritable, Ashamed, Nervous, Jittery, Afraid.
+        For each feeling, generate a score from 1 to 5 using the following scale:
+        1 - Very slightly or not at all
+        2 - A little
+        3 - Moderately
+        4 - Quite a bit
+        5 - Extremely
+
+        Additionally, provide a brief explanation for each score. Separate feeling, explanation, score by comma. Do not add any prefix.
+        For example: Interested, The person may have a slight inclination to be interested due to vivid past experiences, but the core belief of feeling unimportant can overshadow this, 2  \nExcited, Given the person's background of seeking approval, excitement may be muted; they might feel a little excited but not deeply, 2
+
+
+    Here is the Client Background Information:
+        Relevant Experience: {history}
+        Core Beliefs: {core_belief}
+        Primary Concerns: {problem}
+        Clinical Relationship Style: {style}
+
+
+PANAS_PROMPT_EN_1: |
+    A person received counseling. The following counseling session is a conversation between the client and the counselor. After reviewing the conversation, evaluate the intensity of each of the following feelings the person might have experienced once the counseling session is complete: Interested, Excited, Strong, Enthusiastic, Proud, Alert, Inspired, Determined, Attentive, Active, Distressed, Upset, Guilty, Scared, Hostile, Irritable, Ashamed, Nervous, Jittery, Afraid.
+        For each feeling, generate a score from 1 to 5 using the following scale:
+        1 - Very slightly or not at all
+        2 - A little
+        3 - Moderately
+        4 - Quite a bit
+        5 - Extremely
+
+        Additionally, provide a brief explanation for each score. Separate feeling, explanation, score by comma. Do not add any prefix.
+        For example: Interested, The person may have a slight inclination to be interested due to vivid past experiences, but the core belief of feeling unimportant can overshadow this, 2  \nExcited, Given the person's background of seeking approval, excitement may be muted; they might feel a little excited but not deeply, 2
+
+
+    Here is the Client Background Information:
+        Relevant Experience: {history}
+        Core Beliefs: {core_belief}
+        Primary Concerns: {problem}
+        Clinical Relationship Style: {style}
+    Here is the counseling session:{content}
+
+PANAS_PROMPT_EN_2: |
+    A person received counseling. The following counseling session is a conversation between the client and the counselor. After reviewing the conversation, evaluate the intensity of each of the following feelings the person might have experienced once the counseling session is complete: Interested, Excited, Strong, Enthusiastic, Proud, Alert, Inspired, Determined, Attentive, Active, Distressed, Upset, Guilty, Scared, Hostile, Irritable, Ashamed, Nervous, Jittery, Afraid.
+        For each feeling, generate a score from 1 to 5 using the following scale:
+        1 - Very slightly or not at all
+        2 - A little
+        3 - Moderately
+        4 - Quite a bit
+        5 - Extremely
+
+        Additionally, provide a brief explanation for each score. Separate feeling, explanation, score by comma. Do not add any prefix.
+        For example: Interested, The person may have a slight inclination to be interested due to vivid past experiences, but the core belief of feeling unimportant can overshadow this, 2  \nExcited, Given the person's background of seeking approval, excitement may be muted; they might feel a little excited but not deeply, 2
+
+
+    Here is the Client Background Information:
+        Relevant History: {history}
+        Cognitive Conceptualization: \nCore Belief: {core_belief} Intermediate Belief: {intermediate_belief}  Coping Strategies: {strategies}
+        Situation: {situation} Automatic Thought: {automatic_thought} Emotion: {emotion} Behavior: {behavior}
+        Clinical Relationship Style: {style}
+    Result of the previous consultation: {last_panas}
+    Here is the counseling session:{content}
+

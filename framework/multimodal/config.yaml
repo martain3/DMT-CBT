@@ -1,0 +1,212 @@
+llm:
+  backend: "local_router"   # api | local_router
+  model: ""
+  api_key: ""
+  base_url: ""
+
+local_agent:
+  base_model: "models/base"
+  device: "auto"
+  therapist_lora: "models/therapist"
+  strategy_lora: "models/strategy"
+  tool_lora: "models/tool"
+  homework_lora: "models/homework"
+  vl_therapist_enabled: true
+  vl_therapist_base_model: "models/vision/"
+  vl_therapist_lora: "models/therapist_vl"
+  vl_therapist_device: "auto"
+  therapist_max_new_tokens: 512
+  strategy_max_new_tokens: 512
+  tool_max_new_tokens: 512
+  homework_max_new_tokens: 256
+  therapist_temperature: 0.7
+  strategy_temperature: 0.7
+  tool_temperature: 0.7
+  homework_temperature: 0.7
+  therapist_top_p: 0.9
+  strategy_top_p: 0.9
+  tool_top_p: 0.9
+  homework_top_p: 0.9
+  therapist_do_sample: true
+  strategy_do_sample: false
+  tool_do_sample: false
+  homework_do_sample: false
+
+paths:
+  prompt_dir: "framework/prompts"
+  clients_json: "data/Client_Case/clients_profile.json"
+  tool_dir: "data/Toollib"
+
+image_retrieval:
+  enabled: true
+  pic_root: "runs/disfa/pic"
+  metadata_glob: "runs/disfa/record/*_Metadata.csv"
+  pic_profile_csv: "runs/disfa/cbt_client_profiles.csv"
+  client_profile_json: "data/Client_Case/clients_profile.json"
+  embedding_model_path: "models/embedding/"
+  embedding_device: "auto"
+  subject_lock_scope: "style_client"
+  age_window_primary: 10
+  age_window_fallback: 20
+  topk: 5
+
+hyperparameters:
+  start_client_index: 30
+  end_client_index: 40
+  # style_id 可多选；范围 0-5
+  style_ids: [0,1,2,3,4,5]
+  current_session: [1,2,3,4,5,6]
+  cross_session_memory_enabled: true
+  max_total_turns: 35
+  max_turns_per_stage: 3
+  max_tool_turns: 2
+  timeout_advance_enabled: true
+  history_window_messages: 10
+  incongruence_enabled: true
+  incongruence_p_early: 0.10
+  incongruence_p_mid: 0.30
+  incongruence_p_late: 0.20
+  incongruence_act_dedup_window: 6
+  incongruence_emo_sampling_weights:
+    opposite: 0.7
+    adjacent: 0.2
+    other: 0.1
+
+stage_constraints:
+  session1:
+    early: [1, 6]
+    mid: [7, 8]
+    late: [9, 12]
+  session2:
+    early: [1, 9]
+    mid: [10, 18]
+    late: [19, 23]
+  session3:
+    early: [1, 7]
+    mid: [8, 17]
+    late: [18, 22]
+  session4:
+    early: [1, 7]
+    mid: [8, 19]
+    late: [20, 24]
+  session5:
+    early: [1, 7]
+    mid: [8, 22]
+    late: [23, 27]
+  session6:
+    early: [1, 7]
+    mid: [8, 16]
+    late: [17, 20]
+
+tool_selection:
+  whitelist_enabled: true
+  stage_step_whitelist:
+    介绍治疗计划:
+      - [1, 8]
+    会谈总结与反馈:
+      - [2, 19]
+      - [3, 18]
+      - [4, 20]
+      - [5, 23]
+      - [6, 17]
+    信息收集:
+      - [1, 3]
+    修正中间信念:
+      - [4, 16]
+    修正核心信念:
+      - [5, 17]
+    回顾家庭作业:
+      - [3, 6]
+      - [4, 6]
+      - [5, 6]
+      - [6, 6]
+    回顾治疗进展:
+      - [6, 13]
+    布置家庭作业:
+      - [2, 14]
+      - [3, 17]
+      - [4, 19]
+      - [5, 22]
+      - [6, 14]
+    引入认知模型:
+      - [2, 17]
+      - [3, 11]
+      - [6, 11]
+    童年溯源:
+      - [5, 15]
+    设定总体目标:
+      - [1, 7]
+    评估中间信念:
+      - [4, 12]
+      - [4, 14]
+    评估核心信念:
+      - [5, 13]
+    评估自动思维:
+      - [3, 12]
+    识别中间信念:
+      - [4, 11]
+    识别核心信念:
+      - [5, 11]
+    识别自动思维:
+      - [2, 17]
+      - [3, 10]
+      - [4, 10]
+      - [5, 10]
+      - [6, 10]
+    询问情绪:
+      - [2, 5]
+      - [3, 1]
+      - [4, 1]
+      - [5, 1]
+      - [6, 1]
+    问题具象化:
+      - [2, 11]
+      - [3, 8]
+      - [4, 8]
+      - [5, 8]
+      - [6, 8]
+    预防复发与应对计划:
+      - [6, 14]
+      - [6, 15]
+      - [6, 16]
+  embedding_enabled: true
+  embedding_model_path: "models/embedding/"
+  embedding_device: "auto"
+  stage_weight: 0.7
+  reply_weight: 0.3
+  topk: 4
+
+homework_selection:
+  enabled: true
+  activity_csv_path: "data/Homework/activity.csv"
+  embedding_enabled: true
+  embedding_model_path: "models/embedding/"
+  embedding_device: "auto"
+  embedding_cache_path: "runs/cache/homework_embedding_cache.json"
+  problem_weight: 0.30
+  situation_weight: 0.25
+  reply_weight: 0.20
+  cognitive_weight: 0.25
+  topk: 5
+
+output:
+  run_id:
+  base_dir: "runs/multimodal"
+  process_base_dir: "runs/multimodal/process"
+  dataset_base_dir: "runs/multimodal/datasets"
+  datasets_compair_base_dir: "runs/multimodal/datasets_compair"
+  summary_base_dir: "runs/multimodal/summary"
+  continuity_base_dir: "runs/multimodal/continuity"
+  turn_log_enabled: true
+  train_base_enabled: true
+  dataset_save_enabled: true
+  datasets_compair_enabled: true
+  train_base_dir: "runs/multimodal/trajectories"
+
+style_list:
+  - "不被理解：觉得咨询师在公事公办、无法共情。与咨询师存在心理距离，有疏离感。"
+  - "被控制：来访者会对咨询师的各种安排不满，对咨询师产生对立情绪和行为。"
+  - "防御或猜疑：用一些话语来遮掩，防止咨询师对情况进行了解。"
+  - "控制：希望能控制咨询师和掌控咨询关系，让咨询师按照他的意愿行事。"
+  - "顺从：遇事不够自主，经常会不断寻求咨询的意见和建议。"
+  - "推卸责任：习惯推卸责任，生怕事情落在自己身上，更担心失败的事情是自己造成的。"

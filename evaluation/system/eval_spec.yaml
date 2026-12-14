@@ -1,0 +1,102 @@
+hyperparameters:
+  source_root: "data/DMTCorpus/eval/trajectories"
+  style: [0, 1, 2, 3, 4, 5]
+  start_client_index: 121
+  end_client_index: 131
+  current_session: [1, 2, 3, 4, 5, 6]
+
+models:
+  text_base_model: "models/base"
+  vl_base_model: "models/vision/"
+  therapist_lora: "models/therapist"
+  vl_therapist_lora: "models/therapist_vl"
+  strategy_lora: "models/strategy"
+  tool_lora: "models/tool"
+  homework_lora: "models/homework"
+
+runtime:
+  device: "cuda"
+  gpu_id: 0
+  max_new_tokens:
+    therapist: 256
+    vl_therapist: 256
+    strategy: 256
+    tool: 128
+    homework: 256
+  temperature:
+    therapist: 0.7
+    vl_therapist: 0.7
+    strategy: 0.7
+    tool: 0.7
+    homework: 0.7
+
+similarity:
+  model_path: "models/embedding/"
+
+api_memory_eval:
+  enabled: true
+  prompt_config_path: "evaluation/judge.example.yaml"
+  datasets_compair_root: "data/DMTCorpus/eval/dialogues"
+  datasets_root: "data/DMTCorpus/eval/continuity"
+  results_dir: "runs/system"
+  output_path: "runs/system/api_memory_eval_summary.json"
+  request_timeout_sec: 180
+  max_retries: 3
+  ssl_verify: true
+
+batch_eval:
+  enabled_agents: ["strategy", "tool", "homework"]
+  gpu_ids: [0, 1]
+  max_parallel: 2
+  results_dir: "runs/system"
+
+strategy_agent:
+  enabled: true
+  gold_source: "train_base.strategy.parsed"
+  model: ""
+  metrics:
+    - completion_accuracy
+    - extraction_non_empty_accuracy
+    - extraction_value_rouge_l
+    - stage_transition_accuracy
+    - state_update_consistency
+
+tool_agent:
+  enabled: true
+  gold_source: "train_base.tool.parsed"
+  model: ""
+  metrics:
+    - tool_action_accuracy
+    - tool_action_macro_f1
+    - trigger_precision_recall_f1
+    - tool_id_accuracy
+    - invalid_trigger_rate
+
+homework_agent:
+  enabled: true
+  gold_source: "train_base.homework"
+  model: ""
+  metrics:
+    - homework_trigger_accuracy
+    - reference_homework_rouge_l
+    - reference_homework_embedding_cosine
+    - candidate_hit_at_k
+
+memory:
+  enabled: true
+  gold_source: "state_after / final_state_ccd"
+  metrics:
+    - state_key_precision_recall_f1
+    - state_value_rouge_l
+    - state_value_embedding_cosine
+    - state_pollution_rate
+
+therapist:
+  enabled: false
+  model: ""
+  note: "Prefer expert review or paired comparison rather than pure automatic accuracy."
+
+vl_therapist:
+  enabled: false
+  model: ""
+  note: "Use paired comparison against text therapist on image-conditioned turns."

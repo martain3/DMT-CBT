@@ -1,0 +1,19 @@
+dataset_root: "data/DMTCorpus/eval/dialogues"
+style_id: [0, 1, 2, 3, 4, 5]
+start_client_index: 121
+end_client_index: 130
+session_nums: [1, 2, 3, 4, 5, 6]
+sample_size: null
+seed: 42
+output_dir: "runs/panas_independent"
+prompt_path: "evaluation/panas/prompt_independent.yaml"
+prompt_lang: "cn"
+client_profile_path: "data/Client_Case/clients_profile.json"
+max_retries: 3
+sleep_seconds: 5.0
+llm:
+  api_key: ""
+  base_url: ""
+  model: ""
+  timeout_seconds: 120
+  sdk_max_retries: 0

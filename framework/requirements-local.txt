@@ -1,0 +1,8 @@
+-r ../requirements.txt
+torch
+transformers
+peft
+sentence-transformers
+opencv-python
+qwen-vl-utils
+Pillow

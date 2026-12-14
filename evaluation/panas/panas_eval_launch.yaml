@@ -1,0 +1,11 @@
+mode: "all"  # all | single | list
+
+# mode=single 时生效
+single_script: "panas_eval.py"
+
+# mode=list 时生效
+script_list:
+  - "panas_eval.py"
+
+# all/list 模式下脚本执行间隔（秒）
+sleep_seconds: 0

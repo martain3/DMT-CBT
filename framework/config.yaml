@@ -1,0 +1,202 @@
+llm:
+  model: ""
+  api_key: ""
+  base_url: ""
+
+hyperparameters:
+  # 从 data/Client_Case/clients_profile.json 中选择的起始索引 （左闭右开，训练为 [0, 30)，评估为 [30, 40)）
+  start_client_index: 0
+
+  end_client_index: 1
+  
+  # 来访者交互风格编号，见下方 style_list（0–5）
+  style: 0
+  
+  # 当前处于哪个 session [(1 - 6)]
+  current_session: [1,2,3,4,5,6]
+  # 是否注入上一 session 的连续状态。若为 false，则仅使用同一 session 内提取到的中间状态
+  cross_session_memory_enabled: true
+  # 单次会谈总轮次上限（原硬编码为30）
+  max_total_turns: 35
+  # 每个阶段最多允许的轮次数，超出后自动推进，防止卡死在同一步
+  max_turns_per_stage: 3
+  # 同一工具连续挂载的最大轮次，达到后强制 over，避免工具长期不下线
+  max_tool_turns: 2
+  # 是否开启“阶段超时自动推进”
+  timeout_advance_enabled: true
+  # sliding window：每轮仅使用最近 x 条历史消息（约 x/2 轮对话）。0 表示使用全部历史
+  history_window_messages: 10
+
+  # 非言语不一致性注入配置
+  incongruence_enabled: true
+  incongruence_p_early: 0.10
+  incongruence_p_mid: 0.30
+  incongruence_p_late: 0.20
+  # 不一致动作模板去重窗口（最近 N 轮不重复）
+  incongruence_act_dedup_window: 6
+  # 不一致情绪采样权重（相对原始emo）：相反 > 相邻 > 其他
+  incongruence_emo_sampling_weights:
+    opposite: 0.7
+    adjacent: 0.2
+    other: 0.1
+
+stage_constraints:
+  session1:
+    early: [1, 6]
+    mid: [7, 8]
+    late: [9, 12]
+  session2:
+    early: [1, 9]
+    mid: [10, 18]
+    late: [19, 23]
+  session3:
+    early: [1, 7]
+    mid: [8, 17]
+    late: [18, 22]
+  session4:
+    early: [1, 7]
+    mid: [8, 19]
+    late: [20, 24]
+  session5:
+    early: [1, 7]
+    mid: [8, 22]
+    late: [23, 27]
+  session6:
+    early: [1, 7]
+    mid: [8, 16]
+    late: [17, 20]
+
+tool_selection:
+  # 白名单开关：按“当前阶段名 -> [session, step] 列表”限制可用工具
+  whitelist_enabled: true
+  stage_step_whitelist:
+    介绍治疗计划:
+      - [1, 8]
+    会谈总结与反馈:
+      - [2, 19]
+      - [3, 18]
+      - [4, 20]
+      - [5, 23]
+      - [6, 17]
+    信息收集:
+      - [1, 3]
+    修正中间信念:
+      - [4, 16]
+    修正核心信念:
+      - [5, 17]
+    回顾家庭作业:
+      - [3, 6]
+      - [4, 6]
+      - [5, 6]
+      - [6, 6]
+    回顾治疗进展:
+      - [6, 13]
+    布置家庭作业:
+      - [2, 14]
+      - [3, 17]
+      - [4, 19]
+      - [5, 22]
+      - [6, 14]
+    引入认知模型:
+      - [2, 17]
+      - [3, 11]
+      - [6, 11]
+    童年溯源:
+      - [5, 15]
+    设定总体目标:
+      - [1, 7]
+    评估中间信念:
+      - [4, 12]
+      - [4, 14]
+    评估核心信念:
+      - [5, 13]
+    评估自动思维:
+      - [3, 12]
+    识别中间信念:
+      - [4, 11]
+    识别核心信念:
+      - [5, 11]
+    识别自动思维:
+      - [2, 17]
+      - [3, 10]
+      - [4, 10]
+      - [5, 10]
+      - [6, 10]
+    询问情绪:
+      - [2, 5]
+      - [3, 1]
+      - [4, 1]
+      - [5, 1]
+      - [6, 1]
+    问题具象化:
+      - [2, 11]
+      - [3, 8]
+      - [4, 8]
+      - [5, 8]
+      - [6, 8]
+    预防复发与应对计划:
+      - [6, 14]
+      - [6, 15]
+      - [6, 16]
+
+  # 相似度重排配置（有 sentence_transformers 时走 BGE；否则自动回退关键词打分）
+  embedding_enabled: true
+  embedding_model_path: "models/embedding/"
+  embedding_device: "auto"   # auto | cuda | cpu
+  stage_weight: 0.7
+  reply_weight: 0.3
+  topk: 4
+
+homework_selection:
+  enabled: true
+  activity_csv_path: "data/Homework/activity.csv"
+  embedding_enabled: true
+  embedding_model_path: "models/embedding/"
+  embedding_device: "auto"
+  embedding_cache_path: "runs/cache/homework_embedding_cache.json"
+  problem_weight: 0.30
+  situation_weight: 0.25
+  reply_weight: 0.20
+  cognitive_weight: 0.25
+  topk: 5
+
+output:
+  # 留空则自动生成 UTC 时间戳 run_id
+  run_id:
+  # 输出根目录（process/datasets/summary/continuity 各子目录默认挂在该目录下）
+  base_dir: "runs/generation"
+  # 对话过程日志分文件根目录（未设置 turn_log_path 时生效）
+  process_base_dir: "runs/generation/process"
+  # 会话数据集分文件根目录（未设置 dataset_path 时生效）
+  dataset_base_dir: "runs/generation/datasets"
+  # 汇总分文件根目录（未设置 summary_path 时生效）
+  summary_base_dir: "runs/generation/summary"
+  # 跨 session 状态分文件根目录（未设置 continuity_path 时生效）
+  continuity_base_dir: "runs/generation/continuity"
+  # 是否保存逐轮中间日志（JSONL）
+  turn_log_enabled: true
+  # 是否保存“可直接复用训练”的交互基座数据（含prompt/原始输出/解析结果）
+  train_base_enabled: true
+  # 是否保存会话数据集与汇总（dataset为JSON；summary为JSONL）
+  dataset_save_enabled: true
+  # 训练基座分文件根目录（未设置 train_base_path 时生效，路径为 {train_base_dir}/{style_id}/{client_id}/sessionx.jsonl）
+  train_base_dir: "runs/generation/trajectories"
+  # 可选：若要固定文件名可显式填写；留空则使用各自的分文件目录
+  # turn_log_path: "runs/generation/logs/custom_turns.jsonl"
+  # train_base_path: "runs/generation/trajectories/custom_train_base.jsonl"
+  # dataset_path: "runs/generation/datasets/custom_dataset.json"
+  # summary_path: "runs/generation/summary/custom_summary.jsonl"
+  # continuity_path: "runs/generation/continuity/custom_continuity.jsonl"
+
+
+style_list:
+  - "不被理解：觉得咨询师在公事公办、无法共情。与咨询师存在心理距离，有疏离感。"
+  - "被控制：来访者会对咨询师的各种安排不满，对咨询师产生对立情绪和行为。"
+  - "防御或猜疑：用一些话语来遮掩，防止咨询师对情况进行了解。"
+  - "控制：希望能控制咨询师和掌控咨询关系，让咨询师按照他的意愿行事。"
+  - "顺从：遇事不够自主，经常会不断寻求咨询的意见和建议。"
+  - "推卸责任：习惯推卸责任，生怕事情落在自己身上，更担心失败的事情是自己造成的。"
+
+paths:
+  clients: "data/Client_Case/clients_profile.json"
+  tools: "data/Toollib"

@@ -1,0 +1,11 @@
+local_agent:
+  base_model: models/base
+  therapist_lora: models/therapist
+  strategy_lora: models/strategy
+  tool_lora: models/tool
+  homework_lora: models/homework
+  device: auto
+  therapist_max_new_tokens: 512
+  therapist_temperature: 0.7
+  therapist_top_p: 0.9
+  therapist_do_sample: false

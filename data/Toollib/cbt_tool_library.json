@@ -1,0 +1,481 @@
+[
+  {
+    "tool_id": "01",
+    "applicable_stages": [
+      "引入认知模型"
+    ],
+    "description_and_trigger": "艾利斯情绪ABC模型。当需要帮助来访者理解“情绪并不是由事件本身直接决定，而是与当下信念/想法有关”时，触发此工具。",
+    "therapist_instructions": "向来访者出示《艾利斯情绪ABC模型》图。结合一个简单日常事件说明 A（事件）、B（信念/想法）、C（结果）之间的关系，帮助来访者初步建立“事件—想法—情绪/行为”这一基本框架。",
+    "usage_example": "治疗师：我们就用“朋友没回消息”来试一下。A 是“朋友没回”，B 可能是“他在忙”或“他是不是讨厌我”，C 就会变成不同的情绪和反应。",
+    "content_description": "用于解释 A=诱发事件，B=对事件的想法或信念，C=情绪和行为结果。适合把一个具体案例放进 A/B/C 三部分中，帮助来访者理解情绪并不直接由事件本身决定。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/abc_model_diagram.png"
+  },
+  {
+    "tool_id": "02",
+    "applicable_stages": [
+      "引入认知模型"
+    ],
+    "description_and_trigger": "斯蒂芬·霍夫曼的认知行为模型。当需要把 ABC 模型进一步扩展到情绪、生理、行为多个结果通道时，触发此工具。",
+    "therapist_instructions": "向来访者出示《斯蒂芬·霍夫曼的认知行为模型》图。说明一个事件经由认知加工后，不只会带来情绪，还可能伴随生理反应与行为反应，从而帮助来访者更完整地观察自己的反应系统。",
+    "usage_example": "治疗师：同样是“明天要汇报”这个事件，你脑中可能冒出“我会出错”，接着不仅会紧张，还可能心跳加快、手心出汗，甚至开始回避准备。",
+    "content_description": "用于说明事件经过认知加工后，会同时影响情绪、生理和行为反应。适合帮助来访者更完整地观察自己在同一情境下的多通道反应。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/hofmann_cbt_model_diagram.png"
+  },
+  {
+    "tool_id": "03",
+    "applicable_stages": [
+      "引入认知模型"
+    ],
+    "description_and_trigger": "威斯特布鲁克等人的认知行为模型。当需要说明认知、情绪、行为、生理之间会彼此影响，而不是单向线性变化时，触发此工具。",
+    "therapist_instructions": "向来访者出示《威斯特布鲁克等人的认知行为模型》图。解释认知、情绪、行为和生理可能相互作用，帮助来访者理解为什么一个小变化有时会牵动整个人的状态。",
+    "usage_example": "治疗师：比如你一想到“我肯定会说错”，就会更焦虑；焦虑一高，你更想逃开；一逃开，下次又更相信自己不行，这几个部分就是互相影响的。",
+    "content_description": "用于说明情境、认知、情绪、行为和生理之间会相互影响，而不是单向变化。适合在问题具象化阶段帮助来访者识别维持问题的相互作用环节。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/westbrook_cbt_model_diagram.png"
+  },
+  {
+    "tool_id": "04",
+    "applicable_stages": [
+      "引入认知模型"
+    ],
+    "description_and_trigger": "基本环式认知行为模型。当需要帮助来访者看见问题如何在“想法—情绪—行为—身体反应”中循环维持时，触发此工具。",
+    "therapist_instructions": "向来访者出示《基本环式认知行为模型》图。邀请其把自己最近一次典型困扰放进循环中，看看哪些环节彼此强化，从而为后续选择干预入口做准备。",
+    "usage_example": "治疗师：我们把你上周那次争吵放进这个圈里看看。你当时怎么想、有什么情绪、做了什么、身体有什么反应，它们之间是怎么互相推着走的？",
+    "content_description": "用于呈现“想法—情绪—行为—身体反应”如何形成自我维持循环。适合把一次典型困扰放进循环中，寻找可以优先干预的入口。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/circular_cbt_model_diagram.png"
+  },
+  {
+    "tool_id": "05",
+    "applicable_stages": [
+      "引入认知模型"
+    ],
+    "description_and_trigger": "怀特等人的认知行为模型。当需要说明问题维持不仅有正向路径，也可能出现更复杂的相互影响路径时，触发此工具。",
+    "therapist_instructions": "向来访者出示《怀特等人的认知行为模型》图。说明在一些复杂问题中，各要素之间的关系可能更交错，帮助来访者理解为什么问题会显得“越陷越深”。",
+    "usage_example": "治疗师：你会发现这不是一条直线，而是几条路径一起在起作用。比如失眠让你更容易往坏处想，往坏处想又让你更不想见人，问题就变复杂了。",
+    "content_description": "用于说明复杂问题中多个成分可能通过多条路径彼此强化。适合帮助来访者理解为什么问题会反复出现或越陷越深。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/white_cbt_model_diagram.png"
+  },
+  {
+    "tool_id": "06",
+    "applicable_stages": [
+      "引入认知模型"
+    ],
+    "description_and_trigger": "郭召良的环式认知行为模型。当需要向来访者说明认知如何直接影响行为，以及多个成分如何形成维持圈时，触发此工具。",
+    "therapist_instructions": "向来访者出示《郭召良的环式认知行为模型》图。围绕其实际案例，指出哪些认知会直接推进行为，哪些行为又进一步维持情绪和身体反应。",
+    "usage_example": "治疗师：我们用你的例子来看，那个“我一开口就会被否定”的想法，是怎么直接让你选择沉默的；而沉默之后，又怎样让焦虑和自责继续维持的。",
+    "content_description": "用于说明认知既会影响情绪，也可能直接推进行为，并与其他成分形成维持圈。适合结合来访者自己的案例讨论问题如何被维持。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/guo_circular_cbt_model_diagram.png"
+  },
+  {
+    "tool_id": "07",
+    "applicable_stages": [
+      "引入认知模型",
+      "识别中间信念",
+      "识别核心信念"
+    ],
+    "description_and_trigger": "亚伦·贝克的T形认知行为模型。当需要帮助来访者理解表层自动思维与更深层中间信念、核心信念之间的关系时，触发此工具。",
+    "therapist_instructions": "向来访者出示《亚伦·贝克的T形认知行为模型》图。说明表层症状和自动思维下面，可能还存在较稳定的规则、态度与核心信念，为后续的纵向概念化做铺垫。",
+    "usage_example": "治疗师：你表面上的自动思维可能是“这次我又搞砸了”，往下一层可能是“我不能犯错”，再往下可能是“我不够好”。这张图就是帮我们把这几层连起来。",
+    "content_description": "用于解释表层自动思维与更深层中间信念、核心信念之间的上下层关系。适合为后续纵向概念化和信念工作做铺垫。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/beck_t_model_diagram.png"
+  },
+  {
+    "tool_id": "08",
+    "applicable_stages": [
+      "信息收集",
+      "童年溯源",
+      "识别核心信念",
+      "引入认知模型"
+    ],
+    "description_and_trigger": "代表现在与过去的概念化模型。当需要把当前情境中的自动思维与过去形成的深层信念联系起来时，触发此工具。",
+    "therapist_instructions": "向来访者出示《代表现在与过去的概念化模型》图。说明上方代表当下情境与自动思维，下方代表过去经历与核心信念，中间则通过箭头向下技术把两者连接起来。",
+    "usage_example": "治疗师：我们先看你这次被批评时脑中冒出的想法，再往下追问：这种感觉以前熟悉吗？也许它会把我们带到更早形成的某种深层看法。",
+    "content_description": "用于把当前情境中的自动思维与过去形成的深层信念联系起来。图中同时呈现当下问题、过去经历和中间的向下连接线索。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/present_past_conceptualization_model.png"
+  },
+  {
+    "tool_id": "09",
+    "applicable_stages": [
+      "信息收集",
+      "问题具象化"
+    ],
+    "description_and_trigger": "概念化搜集资料及其分析维度。当需要向来访者说明咨询师会从哪些方面了解问题，或用于整理概念化所需信息时，触发此工具。",
+    "therapist_instructions": "向来访者出示《概念化搜集资料及其分析维度》表。说明概念化不是随意猜测，而是会系统了解当前问题、诱因、自动思维、情绪行为表现以及更深层的信念与成长经历。",
+    "usage_example": "治疗师：我不是只凭感觉在理解你，而是会一起看诱因、自动思维、情绪、行为、身体反应，以及这些模式是怎么形成和维持的。",
+    "content_description": "用于呈现概念化需要收集的资料类别与分析维度。可帮助来访者理解咨询师会系统了解哪些信息，也可辅助整理问题材料。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/conceptualization_data_dimensions_table.png"
+  },
+  {
+    "tool_id": "10",
+    "applicable_stages": [
+      "信息收集",
+      "问题具象化",
+      "设定总体目标"
+    ],
+    "description_and_trigger": "抑郁障碍的症状清单。当需要帮助来访者把“笼统的困扰”整理成较具体的问题清单，或需要说明结构化咨询会如何从症状识别进入目标与计划时，触发此工具。",
+    "therapist_instructions": "向来访者出示《抑郁障碍的症状清单》表。说明这是一张“把问题具体化”的示例表，不要求来访者完全照搬诊断词，而是借它学习如何把主诉拆成更具体、可识别的症状或困难。可以邀请来访者一起圈出与自己最相近的条目，并据此进入后续的目标讨论。",
+    "usage_example": "治疗师：你可以不用纠结诊断名称，我们只是借这张表把“最近状态不好”拆开来看，比如睡眠、精力、兴趣下降、做事拖延，哪几项最像你现在的情况？",
+    "content_description": "用于把“笼统的困扰”拆成较具体的症状或困难项目。适合作为问题具体化示例，帮助来访者从模糊主诉走向可识别的问题清单。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/depression_symptom_checklist.png"
+  },
+  {
+    "tool_id": "11",
+    "applicable_stages": [
+      "问题具象化"
+    ],
+    "description_and_trigger": "抑郁障碍的咨询目标清单。当治疗需要把“我想变好一些”这类模糊愿望转成可讨论、可追踪的咨询目标时，触发此工具。",
+    "therapist_instructions": "向来访者出示《咨询目标清单》表。说明这张表的用途不是替来访者决定目标，而是示范“目标可以被具体说出来”。可引导来访者从表中挑选与自己相近的目标方向，再改写成符合其现实处境的个人版本。",
+    "usage_example": "治疗师：比如“我想好起来”还比较笼统，我们可以把它改成“这两周能恢复规律作息”或者“每周至少和朋友联系一次”这种更具体的目标。",
+    "content_description": "用于示范咨询目标可以如何从症状或困扰中提炼出来。图中列出多个目标方向，便于来访者挑选并改写成自己的目标版本。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/depression_counseling_goals_checklist.png"
+  },
+  {
+    "tool_id": "12",
+    "applicable_stages": [
+      "介绍治疗计划"
+    ],
+    "description_and_trigger": "抑郁障碍的咨询计划。当需要向来访者解释 CBT 不是随意聊天，而是有阶段、有主题推进的计划性工作时，触发此工具。",
+    "therapist_instructions": "向来访者出示《抑郁障碍的咨询计划》合并图。说明这是一个示例性的治疗推进框架，不是机械模板。重点帮助来访者理解：前期通常会做评估和问题具体化，中期会围绕自动思维、信念和行为模式工作，后期会回顾进展并准备预防复发。可结合来访者当前阶段，指出自己目前大致处在哪一段。",
+    "usage_example": "治疗师：这不是死板流程，而是一张路线图。前面我们会先把问题看清楚，接着练习识别和调整自动思维，再往后处理更深层的信念和复发预防。",
+    "content_description": "用于说明治疗计划的阶段推进。图中按会谈阶段列出主要任务，便于来访者理解治疗的整体路径、当前所处阶段以及后续可能的工作重点。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/depression_counseling_plan_merged.png"
+  },
+  {
+    "tool_id": "14",
+    "applicable_stages": [
+      "设定总体目标",
+      "问题具象化"
+    ],
+    "description_and_trigger": "目标清单。当来访者的目标表达过于笼统，如“我想幸福一点”“我想别这么难受了”时，触发此工具。",
+    "therapist_instructions": "向来访者出示《目标清单》。说明目标需要尽量具体、可观察、可衡量。请来访者把模糊愿望改写成若干条更具体的目标句子，并优先选出本阶段最重要的 1 至 3 项。",
+    "usage_example": "治疗师：我们先不写“变好一点”，改成“这一周有 3 天能按计划起床并出门”这种更容易判断有没有做到的目标。",
+    "content_description": "空白目标清单模板。包含“目标内容”“希望达到的具体表现”“完成标记或备注”等栏目，用于把模糊愿望改写成具体、可追踪的咨询目标。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/goal_list_sheet.png"
+  },
+  {
+    "tool_id": "15",
+    "applicable_stages": [
+      "会谈总结与反馈"
+    ],
+    "description_and_trigger": "咨询笔记。当会谈中出现值得带走复习的关键观点、替代想法或应对要点，需要来访者做简短记录时，触发此工具。",
+    "therapist_instructions": "向来访者出示《咨询笔记》。说明咨询笔记不是写长篇感想，而是把本次会谈最重要的 1 至 3 条收获简洁记下来，便于会后复习和使用。",
+    "usage_example": "治疗师：这次你最想带走的一句话是什么？我们把它写在“准备带走的一句提醒”这一栏里。",
+    "content_description": "空白咨询笔记模板。包含“本次会谈最重要的收获”“准备带走的一句提醒”“下次前想尝试的一个行动”等记录位置，用于会谈结束时提炼可复习、可执行的要点。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/session_notes_sheet.png"
+  },
+  {
+    "tool_id": "16",
+    "applicable_stages": [
+      "干预自动思维",
+      "布置家庭作业",
+      "预防复发与应对计划"
+    ],
+    "description_and_trigger": "应付卡。当来访者在某类高频情境中总是被同样的自动思维击中，需要携带式提醒时，触发此工具。",
+    "therapist_instructions": "向来访者出示《应付卡》。说明应付卡通常把“容易触发的情形或典型自动思维”写在前半部分，把“此时更合适的提醒语、应对步骤或可执行行动”写在后半部分。可请来访者现场完成一张属于自己的应付卡。",
+    "usage_example": "治疗师：上半部分写“领导临时找我时，我会自动想到自己要挨批了”；下半部分写“先停 10 秒，确认事实，再决定怎么回应”。",
+    "content_description": "空白应付卡模板。分为“容易被触发的情境/典型自动思维”和“提醒自己的话/应对步骤/可执行行动”两部分，用于在高频触发情境中快速调用更平衡的反应。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/coping_card_sheet.png"
+  },
+  {
+    "tool_id": "17",
+    "applicable_stages": [
+      "布置家庭作业"
+    ],
+    "description_and_trigger": "家庭作业计划表。当需要把本次会谈形成的练习安排具体化，并确认来访者会后要做什么时，触发此工具。",
+    "therapist_instructions": "向来访者出示《家庭作业计划表》。说明家庭作业应尽量具体、清楚，最好在会谈结束前确认完成方式、时间和最低完成标准。可现场逐条写下本周要练习的内容。",
+    "usage_example": "治疗师：这一周我们先安排两项，第一项是记录 3 次自动思维，第二项是练习 4 次放松。我们把“何时做”和“做到什么程度算完成”都写清楚。",
+    "content_description": "空白家庭作业计划表。包含“本周练习”“何时做”“做到什么程度算完成”“完成情况/感受”等栏目，用于明确会后练习内容并便于下次会谈回顾。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/homework_sheet.png"
+  },
+  {
+    "tool_id": "18",
+    "applicable_stages": [
+      "干预自动思维",
+      "回顾治疗进展"
+    ],
+    "description_and_trigger": "认知评估中四个改变的关系。当需要向来访者解释为什么 CBT 会同时关注想法、情绪、行为和客观结果，而不是只盯着“感觉有没有好一点”时，触发此工具。",
+    "therapist_instructions": "向来访者出示“认知评估中四个改变的关系”图。说明咨询效果可以从认知、情绪、行为和客观结果几个层面一起观察。可用它帮助来访者理解：有时先变的是想法，有时先变的是行为，最终都会影响整体进展。",
+    "usage_example": "治疗师：有时候你会先感觉到“没那么绝望了”，有时候是先开始愿意出门了，也有时候是脑中冒出的想法没那么极端了，这几个层面都会提示改变在发生。",
+    "content_description": "用于说明咨询效果可以从认知、情绪、行为和客观结果四个层面一起观察。适合在评估与回顾阶段帮助来访者理解改变并不只看“感觉好一点没有”。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/four_domains_of_change_diagram.png"
+  },
+  {
+    "tool_id": "19",
+    "applicable_stages": [
+      "评估打分",
+      "评估自动思维",
+      "评估中间信念",
+      "评估核心信念"
+    ],
+    "description_and_trigger": "观念评定标尺。当需要让来访者用 0–100% 评估自己对某个自动思维、旧信念或新信念的相信程度时，触发此工具。",
+    "therapist_instructions": "向来访者出示“观念评定标尺”。说明 0 表示毫不相信，100 表示完全相信，50 表示半信半疑。请来访者在干预前后都给出分数，用于比较变化。",
+    "usage_example": "治疗师：你现在对“我一定会失败”这句话有多相信？0 分是完全不信，100 分是完全相信。",
+    "content_description": "一条 0–100 的观念评定标尺，用于评估自动思维、旧信念或新信念的相信程度，并比较干预前后的变化。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/belief_rating_scale.png"
+  },
+  {
+    "tool_id": "20",
+    "applicable_stages": [
+      "询问情绪",
+      "评估打分"
+    ],
+    "description_and_trigger": "情绪评定标尺。当需要让来访者用 0–100% 评估某种消极情绪的强度时，触发此工具。",
+    "therapist_instructions": "向来访者出示“情绪评定标尺”。先确认此刻最主要的情绪名称，再请其用 0 到 100 评分，并在干预后重新评分比较变化。",
+    "usage_example": "治疗师：我们先只评估你现在最明显的情绪，比如焦虑或难过，请给它打一个 0 到 100 的分数。",
+    "content_description": "一条 0–100 的情绪评定标尺，用于评估某种情绪在当下或某个情境中的强度，并比较干预前后的变化。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/emotion_rating_scale.png"
+  },
+  {
+    "tool_id": "21",
+    "applicable_stages": [
+      "询问情绪",
+      "评估打分"
+    ],
+    "description_and_trigger": "主观痛苦指数含义。当需要向来访者说明 SUDs 0–10 分各等级大致表示什么，或帮助其学习给不同焦虑情境评分时，触发此工具。",
+    "therapist_instructions": "向来访者出示《主观痛苦指数含义》合并图。说明这是一份评分参考，不要求机械照抄，重点是学会区分不同情境下的主观痛苦强度，并尽量保持自己前后评分口径一致。",
+    "usage_example": "治疗师：比如 2 分可能只是有点不舒服，5 分已经明显紧张，8 分会觉得很难撑住。我们先给你说的那个场景打个大致分数，后面都按这个口径来。",
+    "content_description": "SUDs 评分参考表。按 0–10 分列出不同主观痛苦等级的典型含义，用于帮助来访者学习对焦虑、紧张或痛苦强度进行稳定评分。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/suds_meaning_scale_merged.png"
+  },
+  {
+    "tool_id": "23",
+    "applicable_stages": [
+      "评估自动思维"
+    ],
+    "description_and_trigger": "自动思维问卷。当需要使用自动思维问卷条目，了解来访者近一周消极自动思维出现频度时，触发此工具。",
+    "therapist_instructions": "向来访者出示《自动思维问卷》合并图。说明这是一份量表，可用于自评近一周相关想法的出现频度；更适合做阶段性比较，而非单次结论。",
+    "usage_example": "治疗师：这份问卷不是为了给你下结论，而是看看近一周像“我不够好”“事情会变糟”这类想法出现得有多频繁，后面也能拿来比较有没有变化。",
+    "content_description": "自动思维问卷完整条目。包含多条常见消极自动思维陈述及对应评分栏，用于评估近一周自动思维出现的频度或强度，并支持阶段性比较。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/automatic_thoughts_questionnaire_merged.png"
+  },
+  {
+    "tool_id": "25",
+    "applicable_stages": [
+      "评估中间信念"
+    ],
+    "description_and_trigger": "功能失调性态度量表。当需要使用 DAS 条目，了解来访者较稳定的功能失调性态度时，触发此工具。",
+    "therapist_instructions": "向来访者出示《功能失调性态度量表》合并图。说明此表主要帮助识别较稳定的中间信念或态度模式，更适合用于阶段性对比。",
+    "usage_example": "治疗师：有些想法不是一闪而过的，而是长期的做人规则，比如“只有表现完美才值得被认可”。这张表能帮我们看看这类态度在你身上有多强。",
+    "content_description": "功能失调性态度量表完整条目。包含多条态度性陈述及多级评分栏，用于识别较稳定的功能失调性态度和中间信念倾向。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/dysfunctional_attitudes_scale_merged.png"
+  },
+  {
+    "tool_id": "27",
+    "applicable_stages": [
+      "评估核心信念"
+    ],
+    "description_and_trigger": "人格障碍信念问卷（简版）。当需要使用核心信念相关条目，初步了解来访者较深层、较稳定的信念模式时，触发此工具。",
+    "therapist_instructions": "向来访者出示《人格障碍信念问卷（简版）》合并图。说明这是信念条目，可帮助识别较深层、较稳定的核心信念模式；使用时应结合来访者处境做临床理解，而不是机械贴标签。",
+    "usage_example": "治疗师：这些条目不是给你贴标签的，而是帮我们看看你是否长期容易被某些深层看法影响，比如“别人不能信任”或“我必须依赖别人”这种模式。",
+    "content_description": "核心信念相关问卷完整条目。包含多条较深层信念陈述及评分栏，用于初步筛查核心信念模式，并为后续概念化提供线索。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/personality_beliefs_questionnaire_brief_merged.png"
+  },
+  {
+    "tool_id": "30",
+    "applicable_stages": [
+      "信息收集",
+      "评估打分",
+      "回顾治疗进展"
+    ],
+    "description_and_trigger": "大体评定量表评分标准。当需要用 GAS 评分标准粗略评估整体心理状态和社会功能水平时，触发此工具。",
+    "therapist_instructions": "向来访者出示“大体评定量表评分标准”。说明这是一份总体状态评分参考，更适合用于评估期与阶段复评的比较。",
+    "usage_example": "治疗师：这张表更像一个总体温度计，我们不是只看某一次心情，而是粗略看你最近整体功能、症状和生活状态处在哪个区间。",
+    "content_description": "用于根据整体症状和社会功能水平做粗略评估。表中按分数区间列出相应状态描述，适合在评估期和阶段复评时使用。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/global_assessment_scale_criteria.png"
+  },
+  {
+    "tool_id": "31",
+    "applicable_stages": [
+      "评估中间信念",
+      "修正中间信念"
+    ],
+    "description_and_trigger": "中间信念评估表。当需要持续跟踪旧中间信念下降和新中间信念上升的过程时，触发此工具。",
+    "therapist_instructions": "向来访者出示《中间信念评估表》。说明这张表适合连续记录旧信念与新信念的相信程度变化，用来观察改变是否稳定。",
+    "usage_example": "治疗师：我们把旧信念写成“我必须让所有人满意”，新信念写成“我希望被认可，但不需要让所有人都满意”，然后分别打分。",
+    "content_description": "空白中间信念评估表。包含日期、旧中间信念、旧信念相信度、新中间信念和新信念相信度等栏目，用于跨会谈追踪信念改变趋势。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/intermediate_belief_evaluation_sheet.png"
+  },
+  {
+    "tool_id": "32",
+    "applicable_stages": [
+      "识别自动思维",
+      "布置家庭作业"
+    ],
+    "description_and_trigger": "自动思维监控表。当来访者需要学习在情绪出现时记录情境、自动思维、情绪强度和行为反应时，触发此工具。",
+    "therapist_instructions": "向来访者出示《自动思维监控表》。说明重点是在情绪出现时抓住当时的具体情境、脑中闪过的想法、情绪强度以及随后的反应，而不是只写“我很难受”。",
+    "usage_example": "治疗师：例如“同事没回消息”写在第一栏，“他是不是在嫌我麻烦”写在第二栏，“焦虑 75 分”写在第三栏。",
+    "content_description": "空白自动思维监控表。包含日期或情境、自动思维、情绪强度和行为/反应等栏目，用于在日常生活中及时捕捉自动思维及其影响。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/automatic_thought_monitoring_sheet.png"
+  },
+  {
+    "tool_id": "34",
+    "applicable_stages": [
+      "干预自动思维",
+      "修正中间信念",
+      "布置家庭作业"
+    ],
+    "description_and_trigger": "行为试验记录表。当需要通过行为试验去比较旧信念和新信念哪一个更符合事实时，触发此工具。",
+    "therapist_instructions": "向来访者出示《行为试验记录表》。说明行为试验的重点不是证明自己必须对，而是先写下旧信念和预测，再通过可执行的小实验收集现实证据，最后比较哪一种看法更符合事实。",
+    "usage_example": "治疗师：旧信念写“如果我在会上发言，大家会觉得我很差”；实验步骤写“本周会议主动说 1 次”；之后再记录实际结果。",
+    "content_description": "空白行为试验记录表。包含旧信念/预测、实验步骤、实际结果和新的结论/评分变化等栏目，用于设计并回顾验证性行为试验。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/behavioral_experiment_record_sheet.png"
+  },
+  {
+    "tool_id": "35",
+    "applicable_stages": [
+      "评估自动思维",
+      "干预自动思维"
+    ],
+    "description_and_trigger": "控辩方技术记录表。当需要通过“像法庭一样分别看支持与反对证据”的方式，帮助来访者更客观地看待自己的想法时，触发此工具。",
+    "therapist_instructions": "向来访者出示《控辩方技术记录表》。说明一边像控方收集支持原想法的证据，一边像辩方收集反对原想法的证据，最后尝试形成更平衡的结论。",
+    "usage_example": "治疗师：我们先把“支持它的证据”写在左边，再把“反对它的证据”写在中间，最后一起写一句更符合事实的结论。",
+    "content_description": "空白控辩方技术记录表。包含支持原想法的证据、反对原想法的证据和更平衡的结论等栏目，用于进行证据导向的认知重评。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/prosecutor_defense_technique_sheet.png"
+  },
+  {
+    "tool_id": "36",
+    "applicable_stages": [
+      "识别自动思维",
+      "布置家庭作业",
+      "回顾家庭作业"
+    ],
+    "description_and_trigger": "自动思维记录表。当需要用较简洁的记录方式帮助来访者练习写下情境、自动思维以及情绪/行为反应时，触发此工具。",
+    "therapist_instructions": "向来访者出示《自动思维记录表》。带来访者逐项填写，说明记录时要写出引发情绪的具体想法，而不是只写概括性的感受。",
+    "usage_example": "治疗师：这张表先不要求写证据分析，只要先练习把“发生了什么—我想了什么—我有什么反应”写清楚。",
+    "content_description": "空白自动思维记录表。包含情境、自动思维和情绪/行为反应等基本栏目，适合在早期训练来访者把情绪背后的具体想法记录下来。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/automatic_thought_record_sheet.png"
+  },
+  {
+    "tool_id": "37",
+    "applicable_stages": [
+      "识别自动思维",
+      "布置家庭作业"
+    ],
+    "description_and_trigger": "ABC作业表（1）。当需要布置 ABC 家庭作业，帮助来访者记录诱发事件、相关想法/信念及其情绪行为后果时，触发此工具。",
+    "therapist_instructions": "向来访者出示《ABC作业表（1）》图片。说明 A 通常指事件或情境，B 指当时的想法或信念，C 指情绪与行为结果；请来访者在生活中遇到波动情境时按表记录。",
+    "usage_example": "治疗师：遇到情绪波动时，先别急着分析，先把 A、B、C 三栏写下来，尤其要把 B 那一瞬间闪过的想法抓住。",
+    "content_description": "ABC 空白作业表。包含 A=诱发事件，B=想法/信念，C=情绪和行为结果三栏，适合早期布置基础记录作业。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/abc_homework_sheet_1.png"
+  },
+  {
+    "tool_id": "38",
+    "applicable_stages": [
+      "干预自动思维",
+      "布置家庭作业"
+    ],
+    "description_and_trigger": "REBT自助表。当需要使用理性情绪行为疗法风格的自助表，帮助来访者围绕事件、信念、结果与修正进行自助练习时，触发此工具。",
+    "therapist_instructions": "向来访者出示《REBT自助表》图片。按表格项目解释各栏要记录的内容，并鼓励来访者在会谈外按这一结构完成自助练习。",
+    "usage_example": "治疗师：我们沿着 A、B、C、D、E 一步步来，先写事件和原来的信念，再练习辩驳它，最后看情绪有没有变化。",
+    "content_description": "REBT 自助表。按事件、信念、结果、辩驳和新的效果等步骤组织，适合进行理性情绪行为疗法风格的结构化自助练习。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/rebt_self_help_sheet.png"
+  },
+  {
+    "tool_id": "39",
+    "applicable_stages": [
+      "评估自动思维",
+      "干预自动思维",
+      "布置家庭作业"
+    ],
+    "description_and_trigger": "思维记录表。当需要引导来访者围绕一个自动思维进行更完整的思维记录，并尝试形成替代性反应时，触发此工具。",
+    "therapist_instructions": "向来访者出示《思维记录表》图片。说明这是一张用于深入检查自动思维并形成替代性反应的记录表，带着来访者逐栏填写，重点放在识别原想法、评估影响，并尝试生成更平衡的想法。",
+    "usage_example": "治疗师：我们先把最困扰你的那个自动思维写下来，再分别找证据支持它、反对它，最后试着形成一句更平衡的替代想法。",
+    "content_description": "空白思维记录表。包含情境、自动思维、情绪、支持证据、反对证据、替代想法和结果变化等栏目，用于对自动思维做更完整的认知检查与修正。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/thought_record_sheet.png"
+  },
+  {
+    "tool_id": "41",
+    "applicable_stages": [
+      "评估自动思维",
+      "干预自动思维"
+    ],
+    "description_and_trigger": "不适应想法自我检核表。当需要帮助来访者自查某个想法是否不适应、是否需要调整时，触发此工具。",
+    "therapist_instructions": "向来访者出示《不适应想法自我检核表》图片。请来访者围绕当前困扰想法逐项自检，用这张表帮助其从“我就是这么想”过渡到“这个想法是否有帮助”。",
+    "usage_example": "治疗师：我们先不急着证明这个想法对不对，而是逐项看看：它有没有证据？是不是太绝对了？这样想对你有没有帮助？",
+    "content_description": "不适应想法自我检核表。包含多个检核问题或判断标准，用于帮助来访者判断某个想法是否失真、是否有帮助以及是否需要调整。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/maladaptive_thoughts_self_checklist.png"
+  },
+  {
+    "tool_id": "42",
+    "applicable_stages": [
+      "布置家庭作业",
+      "预防复发与应对计划"
+    ],
+    "description_and_trigger": "肌肉放松指导。当来访者焦虑明显、需要学习渐进性肌肉放松的具体步骤时，触发此工具。",
+    "therapist_instructions": "向来访者出示《肌肉放松指导》合并图。说明这是渐进性肌肉放松的完整步骤表，可按图中顺序带领来访者体验不同部位的紧张与放松，并约定会后练习频率。",
+    "usage_example": "治疗师：我们先只练一组，比如双手握紧 5 秒，再慢慢放松，留意紧张和放松的差别。之后按图上的顺序把其他部位也做一遍。",
+    "content_description": "渐进性肌肉放松完整指导表。按练习顺序列出身体部位、紧张动作和放松提示，用于会谈内带练和会后重复练习。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/progressive_muscle_relaxation_guide_merged.png"
+  },
+  {
+    "tool_id": "45",
+    "applicable_stages": [
+      "评估中间信念",
+      "修正中间信念"
+    ],
+    "description_and_trigger": "饼图技术记录表。当需要帮助来访者把“全都怪我”或“完全说明我不行”这类单一归因，转化为多因素理解时，触发此工具。",
+    "therapist_instructions": "向来访者出示《饼图技术记录表》。先确定要分析的结果，再和来访者一起列出可能的影响因素，为每个因素分配大致比例，并讨论这种重新分配如何改变原来的极端归因。",
+    "usage_example": "治疗师：这次考试不理想不一定只说明“我很差”，我们把复习时间、睡眠、题型匹配、情绪状态等因素都列出来，再分配比例。",
+    "content_description": "空白饼图技术记录表。包含影响因素、所占比例和说明栏，并配有饼图占比示意区域，用于把结果从单一归因改写为多因素解释。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/pie_chart_technique_sheet.png"
+  },
+  {
+    "tool_id": "47",
+    "applicable_stages": [
+      "识别核心信念",
+      "评估核心信念"
+    ],
+    "description_and_trigger": "核心信念维护机制图。当需要帮助来访者理解核心信念为何会长期稳定存在、为何现实中的积极证据常常进不去而消极证据更容易被吸收时，触发此工具。",
+    "therapist_instructions": "向来访者出示《核心信念维护机制图》。结合最近的一个生活事件解释：核心信念会通过过滤、歪曲或选择性注意等方式维持自己，从而让来访者理解“不是我故意想不开，而是旧有机制在自动运作”。",
+    "usage_example": "治疗师：比如别人今天夸了你一次，你可能很快就略过去；但一条负面反馈却会被牢牢记住。这张图就是在说明旧核心信念怎么筛选信息来维持自己。",
+    "content_description": "用于说明核心信念为何会通过过滤、歪曲或选择性注意等机制维持自己。适合帮助来访者理解“旧信念会自动筛选信息”的过程。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/core_belief_maintenance_mechanism_diagram.png"
+  },
+  {
+    "tool_id": "48",
+    "applicable_stages": [
+      "修正核心信念",
+      "布置家庭作业"
+    ],
+    "description_and_trigger": "每日生活事件表（修正）。当需要给来访者提供修正版生活事件表，帮助其在记录事件的同时开始修正核心信念式解释时，触发此工具。",
+    "therapist_instructions": "向来访者出示《每日生活事件表（修正）》图片。说明这张表是在普通生活事件记录基础上的进一步工作版本，可用于记录并修正事件中的认知歪曲。",
+    "usage_example": "治疗师：今天发生这件事后，你原来会直接得出“果然是我不好”的结论。我们现在把事件记下来，再练习写一个更完整、不过度归咎自己的新解释。",
+    "content_description": "修正版每日生活事件表。除记录事件外，还加入修正后的想法或重新解释栏目，用于把核心信念修正练习带入日常生活。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/corrected_daily_life_events_sheet.png"
+  },
+  {
+    "tool_id": "49",
+    "applicable_stages": [
+      "评估核心信念",
+      "修正核心信念"
+    ],
+    "description_and_trigger": "核心信念评估表。当需要长期追踪旧核心信念与新核心信念的相信程度变化时，触发此工具。",
+    "therapist_instructions": "向来访者出示《核心信念评估表》。说明核心信念改变通常较慢，适合通过多次记录旧信念和新信念的相信程度来观察趋势。",
+    "usage_example": "治疗师：旧核心信念写“我是不值得被爱的”，新核心信念写“我有缺点，但依然值得被尊重和喜欢”，然后分别打分。",
+    "content_description": "空白核心信念评估表。包含日期、旧核心信念、旧信念相信度、新核心信念和新信念相信度等栏目，用于持续追踪深层信念的变化。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/core_belief_evaluation_sheet.png"
+  },
+  {
+    "tool_id": "50",
+    "applicable_stages": [
+      "修正核心信念",
+      "布置家庭作业"
+    ],
+    "description_and_trigger": "核心信念作业表。当需要让来访者练习把消极事件、重新解释以及对旧信念支持力度的变化记录下来时，触发此工具。",
+    "therapist_instructions": "向来访者出示《核心信念作业表》。说明这张表重点不只是记录消极事件，而是练习对事件进行重新解释，并观察这种新解释如何削弱旧核心信念。",
+    "usage_example": "治疗师：这次先记录一件最容易触发旧核心信念的事件，然后尝试写一个更完整的新解释，再看看旧信念的分数有没有变化。",
+    "content_description": "空白核心信念作业表。包含消极事件、新的解释、支持新解释的证据和旧信念变化等栏目，用于把核心信念修正练习带到日常生活中。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/core_belief_homework_sheet.png"
+  },
+  {
+    "tool_id": "51",
+    "applicable_stages": [
+      "修正核心信念",
+      "布置家庭作业",
+      "预防复发与应对计划"
+    ],
+    "description_and_trigger": "积极自我陈述记录表。当需要帮助来访者主动收集支持新核心信念的积极证据，或练习把正向事实转化为自我陈述时，触发此工具。",
+    "therapist_instructions": "向来访者出示《积极自我陈述记录表》。说明这张表的目标是训练来访者看见并记录那些过去常被忽略的积极事实，并把它们转化为可以反复复习的积极自我陈述。",
+    "usage_example": "治疗师：左边先写“我今天主动联系了朋友并得到积极回应”，右边再把它改写成“我有能力主动建立联系”。",
+    "content_description": "空白积极自我陈述记录表。包含积极事实/证据、可以形成的积极自我陈述和当下相信度等栏目，用于巩固新的、更健康的核心信念。",
+    "image_path": "data/Toollib/dataset/cbt_tools/images/positive_self_statement_log_sheet.png"
+  }
+]

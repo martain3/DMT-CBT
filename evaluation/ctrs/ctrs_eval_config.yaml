@@ -1,0 +1,16 @@
+dataset_root: "data/DMTCorpus/eval/dialogues"
+# style_id:
+# - 设为整数（如 0）时，仅评估该 style
+# - 设为整数列表（如 [0,1,2,3,4,5]）时，评估多个 style
+# - 设为 null 时，评估 dataset_root 下全部 style
+style_id: [0, 1, 2, 3, 4, 5]
+start_client_index: 0
+end_client_index: 10
+session_nums: [1,2,3,4,5,6]  # 可多值；保存时会按具体 session_num 分文件
+sample_size: null    # null 表示全量
+seed: 42
+output_dir: "runs/ctrs"
+llm:
+  api_key: ""
+  base_url: ""
+  model: ""

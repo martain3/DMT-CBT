@@ -1,0 +1,26 @@
+rewrite:
+  # LLM 配置（直接写在此处，优先级最高）
+  llm:
+    model: ""
+    api_key: ""
+    base_url: ""
+
+  # 可选回退：当上面 llm 缺失时，读取此文件中的 llm 段
+  llm_config_path: "framework/config.yaml"
+
+  # 输入输出
+  input_root: "runs/generation/datasets"
+  glob_pattern: "*/*/session*.json"
+  output_root: "runs/datasets_rewrite"
+
+  # 改写范围控制（更灵活）
+  start_client_index: 0
+  end_client_index: 5
+  style: 0
+  current_session: [4, 5, 6]
+
+  # 长度约束（改写后）
+  global_min_ratio: 0.70
+  global_max_ratio: 1.30
+  per_turn_min_ratio: 0.70
+  per_turn_max_ratio: 1.35
